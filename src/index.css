@@ -1,0 +1,16 @@
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+}
+
+/* AG Grid: overdue due dates stand out. */
+.ag-theme-alpine .cell-overdue,
+.ag-theme-alpine-dark .cell-overdue {
+  color: #d32f2f;
+  font-weight: 600;
+}

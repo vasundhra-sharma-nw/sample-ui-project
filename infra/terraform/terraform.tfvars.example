@@ -1,0 +1,10 @@
+aws_region  = "us-east-1"
+environment = "dev"
+
+# vpc_id            = "vpc-0123456789abcdef0"
+# public_subnet_ids = ["subnet-aaa", "subnet-bbb"]
+# task_subnet_ids   = ["subnet-ccc", "subnet-ddd"]   # private subnets
+# assign_public_ip  = false                           # when tasks are in private subnets
+
+# certificate_arn = "arn:aws:acm:us-east-1:123456789012:certificate/..."
+image_tag = "latest"
